@@ -76,3 +76,5 @@ lg() {
         rm -f "$LAZYGIT_NEW_DIR_FILE"
     fi
 }
+
+bind 'set show-mode-in-prompt on'
